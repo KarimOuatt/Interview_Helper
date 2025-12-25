@@ -1,0 +1,13 @@
+# 1. Sécurité : On cache la clé API (TRES IMPORTANT)
+.env
+
+# 2. On ne publie pas les gros dossiers inutiles
+interview_helper_venv/
+__pycache__/
+
+# 3. On ne publie pas tes fichiers personnels
+*.pdf
+temp_*.pdf
+
+# 4. Fichiers système
+.DS_Store
